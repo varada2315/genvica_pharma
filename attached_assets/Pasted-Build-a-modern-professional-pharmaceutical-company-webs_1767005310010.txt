@@ -1,0 +1,178 @@
+Build a modern, professional pharmaceutical company website for the brand “Genvica Pharmaceuticals”.
+
+🎯 Core Objective
+
+Create a clean, trustworthy pharma showcase website where:
+
+The brand identity is strongly highlighted
+
+Pharma brands are displayed clearly
+
+Clicking a brand opens a dedicated product listing page
+
+The site feels clinical, credible, and global
+
+This is a showcase-only website, not e-commerce.
+
+🎨 Branding & Color Palette
+
+Extract the primary and secondary colors from the provided logo
+
+Use:
+
+Primary color → headers, buttons, highlights
+
+Secondary color → accents, hover states
+
+White / light grey → background for cleanliness
+
+Overall tone:
+
+Medical
+
+Trust-oriented
+
+Minimal & professional
+
+Avoid loud or flashy colors
+
+🖋 Typography
+
+Headings: Inter / Poppins / Montserrat (semi-bold)
+
+Body text: Inter / Open Sans
+
+Clean spacing, high readability
+
+🏠 Homepage Structure (Hero + Brands)
+Hero Section
+
+Full-width clean hero
+
+Centered or left-aligned:
+
+Genvica Pharmaceuticals (brand name)
+
+Short tagline (example):
+
+“Delivering Trusted Pharmaceutical Solutions”
+
+Subtle medical abstract background or gradient
+
+Primary CTA:
+
+“Explore Our Brands”
+
+Pharma Brands Section
+
+Grid layout of pharma brand cards
+
+Each card includes:
+
+Brand logo or name
+
+Clean card design with hover effect
+
+Clicking a brand:
+→ Navigates to /brands/[brand-name]
+
+🧪 Brand Product Listing Page
+
+Each brand page should:
+
+Show brand name prominently at top
+
+Display products in a responsive grid
+
+Each product card contains:
+
+Product name
+
+Dosage / strength (if available)
+
+Category (tablet, syrup, injection, etc.)
+
+View-only (no price, no cart)
+
+URL structure:
+
+/brands/genvica-care
+/brands/genvica-plus
+
+🧭 Navigation
+
+Top navigation:
+
+Home
+
+Brands
+
+About Us
+
+Contact
+
+Sticky navbar with smooth scroll
+
+📱 Responsiveness
+
+Fully responsive on:
+
+Mobile
+
+Tablet
+
+Desktop
+
+Mobile-first spacing
+
+⚙️ Tech Stack & Behavior
+
+Frontend only
+
+Data stored as structured JSON (brands → products)
+
+Fast load
+
+SEO-friendly structure
+
+Clean component-based architecture
+
+❌ Exclusions (Do NOT add)
+
+No e-commerce
+
+No payment gateway
+
+No cart
+
+No login
+
+No prescription upload
+
+✨ UI/UX Expectations
+
+Soft shadows
+
+Rounded cards
+
+Subtle hover animations
+
+Medical-grade cleanliness
+
+Enterprise-level look
+
+📦 Deliverables
+
+Homepage with brand showcase
+
+Brand-wise product listing pages
+
+Logo-based color palette
+
+Clean, scalable code
+
+🔥 Pro Tip (Optional Add-On Prompt)
+
+If you want Replit to auto-generate content:
+
+“Use placeholder pharma brand names and products that can be easily replaced later.”
