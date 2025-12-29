@@ -28,55 +28,54 @@
 }
 
 :root {
-  /* Clean, Medical, Trustworthy Palette */
+  /* Vibrant Pharmaceutical Palette from Genvica Logo */
   
-  /* Primary: Deep Trusted Blue (Genvica Blue) */
-  --primary: 222 47% 31%; /* #2A4374 */
+  /* Primary: Deep Navy Blue (from logo) */
+  --primary: 218 100% 22%; /* #001F71 */
   --primary-foreground: 0 0% 100%;
 
-  /* Secondary: Vibrant/Modern Accent (e.g., Teal/Purple gradient hint) */
-  --secondary: 199 89% 48%; /* #0DB4F3 - Modern Cyan/Blue */
+  /* Secondary: Vibrant Magenta/Pink (from logo gradient) */
+  --secondary: 334 70% 49%; /* #D71A53 */
   --secondary-foreground: 0 0% 100%;
 
-  /* Backgrounds: Clean White/Grey */
-  --background: 210 20% 98%; /* Very light grey/blue tint */
-  --foreground: 215 28% 17%; /* Dark blue-grey for text */
+  /* Accent: Purple (from logo) */
+  --accent: 264 57% 45%; /* #6C38E0 */
+  --accent-foreground: 0 0% 100%;
+
+  /* Background: Clean off-white with slight warmth */
+  --background: 0 0% 97%; /* #F7F7F7 */
+  --foreground: 218 30% 15%; /* Dark navy-tinted grey */
 
   /* Cards & Surfaces */
   --card: 0 0% 100%;
-  --card-foreground: 215 28% 17%;
+  --card-foreground: 218 30% 15%;
   
   /* Muted Elements */
-  --muted: 210 20% 90%;
-  --muted-foreground: 215 16% 47%;
-
-  /* Accents */
-  --accent: 210 20% 96%;
-  --accent-foreground: 222 47% 31%;
+  --muted: 218 20% 88%;
+  --muted-foreground: 218 15% 45%;
 
   /* Borders */
-  --border: 214 32% 91%;
-  --input: 214 32% 91%;
+  --border: 218 25% 90%;
+  --input: 218 25% 90%;
 
-  --radius: 0.5rem;
+  --radius: 0.75rem;
 }
 
 .dark {
-  /* Dark mode not primary focus but keeping valid values */
-  --background: 222 47% 11%;
-  --foreground: 210 40% 98%;
-  --card: 222 47% 15%;
-  --card-foreground: 210 40% 98%;
-  --primary: 217 91% 60%;
-  --primary-foreground: 222 47% 11%;
-  --secondary: 199 89% 48%;
+  --background: 218 100% 10%;
+  --foreground: 0 0% 98%;
+  --card: 218 100% 12%;
+  --card-foreground: 0 0% 98%;
+  --primary: 218 100% 45%;
+  --primary-foreground: 218 100% 10%;
+  --secondary: 334 70% 60%;
   --secondary-foreground: 0 0% 100%;
-  --muted: 217 33% 17%;
-  --muted-foreground: 215 20% 65%;
-  --accent: 217 33% 17%;
-  --accent-foreground: 210 40% 98%;
-  --border: 217 33% 20%;
-  --input: 217 33% 20%;
+  --muted: 218 30% 25%;
+  --muted-foreground: 218 20% 60%;
+  --accent: 264 80% 60%;
+  --accent-foreground: 0 0% 100%;
+  --border: 218 30% 30%;
+  --input: 218 30% 30%;
 }
 
 @layer base {
@@ -87,6 +86,37 @@
     @apply font-body antialiased bg-background text-foreground;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply font-heading font-semibold tracking-tight;
+    @apply font-heading font-bold tracking-tight;
+  }
+}
+
+/* Custom gradient utilities */
+@layer utilities {
+  .gradient-genvica {
+    @apply bg-gradient-to-r from-primary via-accent to-secondary;
+  }
+
+  .gradient-genvica-text {
+    @apply text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-secondary;
+  }
+
+  .glass-effect {
+    @apply bg-white/70 backdrop-blur-md border border-white/20;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-2xl hover:shadow-primary/15 hover:-translate-y-2;
+  }
+
+  .glow-primary {
+    @apply shadow-lg shadow-primary/20;
+  }
+
+  .glow-secondary {
+    @apply shadow-lg shadow-secondary/20;
+  }
+
+  .glow-accent {
+    @apply shadow-lg shadow-accent/20;
   }
 }
